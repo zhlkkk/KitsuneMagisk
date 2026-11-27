@@ -5,6 +5,7 @@
 
 # The version name of Magisk. Default: git HEAD short SHA1
 version=27.2-kitsune-4
+versionCode=27002
 
 # Output path. Default: out
 #outdir=string
